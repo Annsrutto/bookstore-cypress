@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+
+# Cypress output
+cypress/videos/
+cypress/screenshots/
+
+
+# Environment files
+.env
+.env.local
+
+# Logs and temp files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+cypress/integration/examples/bookstore.cy.js
+
