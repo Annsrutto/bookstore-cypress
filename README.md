@@ -153,7 +153,7 @@ cypress/
 │   ├── commands.js           # Custom commands
 │   └── e2e.js               # Global config
 └── fixtures/
-    └── testdata.json         # Test data
+    └── example.json         # Test data
 
 README.md                     # This file
 cypress.config.js            # Cypress configuration
